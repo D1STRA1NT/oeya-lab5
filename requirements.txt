@@ -1,0 +1,6 @@
+transformers
+accelerate
+sentencepiece
+protobuf
+sacrebleu
+matplotlib
