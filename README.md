@@ -60,7 +60,7 @@ $$
 Короткий перевод штрафуют. \(c\) — число слов перевода, \(r\) — число слов эталона:
 
 $$
-BP = \left\{ \begin{array}{ll} 1, & c \ge r \cr \exp\left(1 - \frac{r}{c}\right), & c < r \end{array} \right.
+BP = \begin{cases} 1, & c \ge r \cr \exp\left(1 - \frac{r}{c}\right), & c < r \end{cases}
 $$
 
 Если перевод не короче эталона, \(BP = 1\).
